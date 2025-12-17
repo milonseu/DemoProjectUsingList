@@ -1,0 +1,25 @@
+﻿@model Product
+@{
+    ViewData["Title"] = "Edit";
+}
+
+
+
+
+<h2>Edit Product</h2>
+
+
+<form asp-action="Edit" method="post">
+<input type="hidden" asp-for="Id" />
+
+
+<label>Name</label><br />
+<input asp-for="Name" /><br /><br />
+
+
+<label>Price</label><br />
+<input asp-for="Price" /><br /><br />
+
+
+<button type="submit">Update</button>
+</form>
